@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+env/
+log/
+outputs/
+*.safetensors
+*.ckpt
+*.bin
+*.onnx
+data/
+metrics.csv
+fusion_metrics.csv
+attack_metrics.csv
+nohup.out
+.DS_Store

@@ -1,0 +1,27 @@
+# Core
+torch>=2.0.0
+torchvision
+numpy
+scipy
+Pillow
+tqdm
+matplotlib
+
+# Diffusion / LoRA training
+diffusers>=0.25.0
+transformers>=4.36.0
+accelerate>=0.25.0
+datasets
+huggingface_hub
+open_clip_torch
+
+# Evaluation
+torchmetrics>=1.0.0
+clean-fid
+nudenet
+
+# Semantic augmentation (Qwen-Max)
+dashscope
+
+# GPU monitoring
+nvidia-ml-py
