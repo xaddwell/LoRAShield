@@ -224,7 +224,7 @@ def load_image(file_path):
 # torch.set_printoptions(precision=15, sci_mode=True)
 
 # # x = int(input())
-# img1_tensor = load_image(f'/Users/randy/Downloads/pokemon/15_o.png')
-# img2_tensor = load_image(f'/Users/randy/Downloads/pokemon/15_h.png')
+# img1_tensor = load_image('path/to/input_a.png')
+# img2_tensor = load_image('path/to/input_b.png')
 # print(ciede2000_loss(img1_tensor, img2_tensor) * 1e-3,
 #       torch.nn.MSELoss()(img1_tensor, img2_tensor))
